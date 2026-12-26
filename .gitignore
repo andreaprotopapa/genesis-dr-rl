@@ -1,0 +1,5 @@
+logs/
+*mp4
+wandb/
+__pycache__/
+*.pyc
